@@ -1,0 +1,10 @@
+/bin/
+/dist/
+/worker
+*.test
+*.out
+coverage.*
+.idea/
+.vscode/
+*.swp
+.DS_Store
